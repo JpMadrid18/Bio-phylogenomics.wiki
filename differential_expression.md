@@ -8,17 +8,17 @@
 ## Resultados e Interpretación
 
 ### Volcano Plots
-![Volcano Plot](/home/earizaa/Documentos/archivos_jpmadrid/Bioinformatica/Proyecto_rnaseq/repositorio_phylogenomics/Bio-phylogenomics/graficos_y_arboles/differential_expression/volcanoplots/volcano1.jpg)
+![Volcano Plot](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/volcano1.jpg)
 
-![Volcano Plot](/home/earizaa/Documentos/archivos_jpmadrid/Bioinformatica/Proyecto_rnaseq/repositorio_phylogenomics/Bio-phylogenomics/graficos_y_arboles/differential_expression/volcanoplots/volcano_ds_vs_Log.jpg)
+![Volcano Plot](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/volcano_ds_vs_Log.jpg)
 
-![Volcano Plot](/home/earizaa/Documentos/archivos_jpmadrid/Bioinformatica/Proyecto_rnaseq/repositorio_phylogenomics/Bio-phylogenomics/graficos_y_arboles/differential_expression/volcanoplots/volcano_ds_vs_plat.jpg)
+![Volcano Plot](/https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/volcano_ds_vs_plat.jpg)
 
-![Volcano Plot](/home/earizaa/Documentos/archivos_jpmadrid/Bioinformatica/Proyecto_rnaseq/repositorio_phylogenomics/Bio-phylogenomics/graficos_y_arboles/differential_expression/volcanoplots/volcano_hs_vs_log.jpg)
+![Volcano Plot](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/volcano_hs_vs_log.jpg)
 
-![Volcano Plot](/home/earizaa/Documentos/archivos_jpmadrid/Bioinformatica/Proyecto_rnaseq/repositorio_phylogenomics/Bio-phylogenomics/graficos_y_arboles/differential_expression/volcanoplots/volcano_hs_vs_plat.jpg)
+![Volcano Plot](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/volcano_hs_vs_plat.jpg)
 
-![Volcano Plot](/home/earizaa/Documentos/archivos_jpmadrid/Bioinformatica/Proyecto_rnaseq/repositorio_phylogenomics/Bio-phylogenomics/graficos_y_arboles/differential_expression/volcanoplots/volcano_log_vs_plat.jpg)
+![Volcano Plot](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/volcano_log_vs_plat.jpg)
 
 
 ### Tabla de Resultados
