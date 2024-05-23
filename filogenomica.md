@@ -8,10 +8,10 @@
 ## Resultados e Interpretación
 
 ### Árboles Filogenéticos
-![Árbol 1](https://github.com/JpMadrid18/Bio phylogenomics/blob/main/graficos_y_arboles/differential_expression/volcanoplots/partitioned.png)
+![Árbol 1](https://github.com/JpMadrid18/Biophylogenomics/blob/main/graficos_y_arboles/differential_expression/volcanoplots/partitioned.png)
 
 
-![Árbol 2](https://github.com/JpMadrid18/Bio phylogenomics/blob/main/graficos_y_arboles/differential_expression/volcanoplots/unpartitionedtree.png)
+![Árbol 2](https://github.com/JpMadrid18/Biophylogenomics/blob/main/graficos_y_arboles/differential_expression/volcanoplots/unpartitionedtree.png)
 
 
 ## Discusión
