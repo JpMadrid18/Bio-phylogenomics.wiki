@@ -36,4 +36,5 @@ Mediante el heatmap se observa como varia la expresión de cada uno de los genes
 El PCA reduce la dimensionalidad de los datos de expresión y muestra la variación entre las muestras. Muestras agrupadas indican similitud en los perfiles de expresión génica, mientras que muestras separadas indican diferencias significativas.
 
 #### Análisis MDS
-Con base en la figura anterior, observamos que no existen agrupaciones para ninguno de los 4 tratamientos, esto nos indica que existen diferencias significativas en los perfiles de expresión génica para todos los tratamientos evaluados.
+Con base en la figura anterior, observamos que existen diferencias significativas para la expresion de genica en cada tratamiento,sin embargo, si existen agrupaciones dependiendo del eje de analisis del grafico. Los tratamientos 
+esto nos indica que existen diferencias significativas en los perfiles de expresión génica para todos los tratamientos evaluados.
