@@ -1,6 +1,6 @@
 # Análisis de Expresión Diferencial
 
-##Volcano Plots
+## Volcano Plots
 
 ![Volcano Plot](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/graficos_y_arboles/differential_expression/volcanoplots/volcanoplot_ds_vs_hs_page-0001.jpg)
 Figura 1. volcanoplot entre las tratamiento HS y DS
