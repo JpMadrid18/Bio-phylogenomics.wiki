@@ -35,12 +35,9 @@ En la figura 4 observamos que no hay una existencia significativa de genes subre
 ### Heatmap
 ![Heatmap](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/graficos_y_arboles/differential_expression/volcanoplots/heatmap-1.pdf)
 
-Mediante el heatmap se observa como varia la expresión de cada uno de los genes dependiendo del tratamiento, por ejemplo, la expresión del gen TRINITY_DN23 presenta una notoria expresión para los tratamientos de PLAT,DS y HS pero para el tratamiento LOG su expresión se ve alterada, así mismo, el gen TRINITY_DN40 se expresa solamente en el tratamiento PLAT.
+Mediante el heatmap se observa como varia la expresión de cada uno de los genes dependiendo del tratamiento, por ejemplo, la expresión del gen TRINITY_DN23 presenta es notoria para los tratamientos de PLAT,DS y HS pero para el tratamiento LOG su expresión se ve disminuida, así mismo, el gen TRINITY_DN40 se expresa solamente  fuertemente en el tratamiento PLAT, en contraste a los demas tratamientos donde su expresividad es muy baja. Con el heatmap tambien podemos analizar si existe alguna diferencia en la expresion genica de ambas especies analizadas para cada tratamiento, en este caso, las 2 especies analizadas para los 4 tratamientos se encuentran agrupadas, lo que quiere decir que en los 4 tratamientos ambas especies presentan niveles de expresion genica muy similares.
 
 ### PCA (Análisis de Componentes Principales)
 ![PCA](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/graficos_y_arboles/differential_expression/volcanoplots/plotMDS_exp.pdf)
-El PCA reduce la dimensionalidad de los datos de expresión y muestra la variación entre las muestras. Muestras agrupadas indican similitud en los perfiles de expresión génica, mientras que muestras separadas indican diferencias significativas.
-
-#### Análisis MDS
+#### Análisis PCA
 Con base en la figura anterior, observamos que existen diferencias significativas para la expresion de genica en cada tratamiento,sin embargo, si existen agrupaciones dependiendo del eje de analisis del grafico. Los tratamientos HS y LOG se encuentran agrupados respecto al eje X el cual explica los datos en un 63%, mientras que los tratamientos DS y PLAT se encuentran agrupados respecto al eje Y , el cual explica un 37% de los datos.
-esto nos indica que existen diferencias significativas en los perfiles de expresión génica para todos los tratamientos evaluados.
