@@ -1,8 +1,13 @@
 # Análisis de Expresión Diferencial
 
+## Metodologia
+
+Trinity es un software que tambien tiene integrado un sistema de mapeo basado en bowtie el cual nos permite mapear las lecturas de nuestro ensamblaje. Con el mapeo realizado Trinity tambien nos permite calcular los niveles de expresion de los transcritos para cada una de las muestras. El resultado del mapeo y el calculo de la expresion genica es una matriz que se utilizara para generar los gráficos que se verán a continuacion para realizar los respectivos análisis. Se eligieron las figuras NMDS, Heatmap y Volcanoplot dada las inferencias que estos graficos nos permiten realizar sobre la expresion de los genes respecto a los tratamientos.
+
+
 ## Volcano Plots
 
-![Volcano Plot](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/graficos_y_arboles/differential_expression/volcanoplots/volcanoplot_ds_vs_hs_page-0001.jpg)
+![Volcano Plot](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/graficos_y_arboles/differential_expression/vlcanoplots/volcanoplot_ds_vs_hs_page-0001.jpg)
 Figura 1. volcanoplot entre las tratamiento HS y DS
 
 
