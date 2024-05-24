@@ -55,12 +55,12 @@ Tabla 1. Tabulacion de los genes subexpresados, sobreexpresados y no significant
 Esta tabla es una representacion numerica de los genes subrepresentados y sobrerepresentados para cada uno de los tratamientos, asi mismo, se observan la cantidad de genes no expresion genica no significante. En este caso, el tratamiento con mayor cantidad de genes subrepresentados y sobrerepresentados es LOG y PLAT, asi mismo, es el tratamiento con menor cantidad de genes no significantes.
 
 
-### Heatmap
+## Heatmap
 ![Heatmap](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/graficos_y_arboles/differential_expression/volcanoplots/heatmap-1_page-0001.jpg)
 
 Mediante el heatmap se observa como varia la expresión de cada uno de los genes dependiendo del tratamiento, por ejemplo, la expresión del gen TRINITY_DN23 presenta es notoria para los tratamientos de PLAT,DS y HS pero para el tratamiento LOG su expresión se ve disminuida, así mismo, el gen TRINITY_DN40 se expresa solamente  fuertemente en el tratamiento PLAT, en contraste a los demas tratamientos donde su expresividad es muy baja. Con el heatmap tambien podemos analizar si existe alguna diferencia en la expresion genica de ambas especies analizadas para cada tratamiento, en este caso, las 2 especies analizadas para los 4 tratamientos se encuentran agrupadas, lo que quiere decir que en los 4 tratamientos ambas especies presentan niveles de expresion genica muy similares.
 
-#### Análisis PCA
+## NMDS
 ![NMDS](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/graficos_y_arboles/differential_expression/volcanoplots/plotMDS_exp_page-0001.jpg)
 
-Con base en la figura anterior, observamos que existen diferencias significativas para la expresion de genica en cada tratamiento,sin embargo, si existen agrupaciones dependiendo del eje de analisis del grafico. Los tratamientos HS y LOG se encuentran agrupados respecto al eje X el cual explica los datos en un 63%, mientras que los tratamientos DS y PLAT se encuentran agrupados respecto al eje Y , el cual explica un 37% de los datos.
+Con base en la figura anterior, observamos que existen diferencias significativas para la expresion de genica en cada tratamiento,sin embargo, si existen agrupaciones dependiendo del eje de analisis del grafico. Los tratamientos HS y LOG se encuentran agrupados respecto al eje X el cual explica los datos en un 63%, mientras que los tratamientos DS y PLAT se encuentran agrupados respecto al eje Y , el cual explica un 27% de los datos.
