@@ -63,4 +63,4 @@ Mediante el heatmap se observa como varia la expresión de cada uno de los genes
 #### Análisis PCA
 ![NMDS](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/graficos_y_arboles/differential_expression/volcanoplots/plotMDS_exp_page-0001.jpg)
 
-Con base en la figura anterior, observamos que existen diferencias significativas para la expresion de genica en cada tratamiento,sin embargo, si existen agrupaciones dependiendo del eje de analisis del grafico. Los tratamientos HS y LOG se encuentran agrupados respecto al eje X el cual explica los datos en un 63%, mientras que los tratamientos DS y PLAT se encuentran agrupados respecto al eje Y , el cual explica un 37% de los datos.
+Con base en la figura anterior, observamos que existen diferencias significativas para la expresion de genica en cada tratamiento,sin embargo, si existen agrupaciones dependiendo del eje de analisis del grafico. Los tratamientos HS y LOG se encuentran agrupados respecto al eje X el cual explica los datos en un 63%, mientras que los tratamientos DS y PLAT se encuentran agrupados respecto al eje Y , el cual explica un 27% de los datos.
