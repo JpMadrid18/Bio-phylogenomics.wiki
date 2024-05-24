@@ -6,32 +6,32 @@ Trinity es un software que tambien tiene integrado un sistema de mapeo basado en
 
 ## Volcano Plots
 
-(https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/graficos_y_arboles/differential_expression/vlcanoplots/volcanoplot_ds_vs_hs_page-0001.jpg)
+![Volcanoplot](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/graficos_y_arboles/differential_expression/vlcanoplots/volcanoplot_ds_vs_hs_page-0001.jpg)
 
 Figura 1. volcanoplot entre las tratamiento HS y DS
 
 
-(https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/volcano_ds_vs_Log.jpg)
+![Volcanoplot](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/volcano_ds_vs_Log.jpg)
 
 Figura 2. volcanoplot entre las tratamiento DS y LOG
 
 
-(/https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/volcano_ds_vs_plat.jpg)
+![Volcanoplot](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/volcano_ds_vs_plat.jpg)
 
 Figura 3. volcanoplot entre las tratamiento DS y PLAT
 
 
-(https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/volcano_hs_vs_log.jpg)
+![Volcanoplot](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/volcano_hs_vs_log.jpg)
 
 Figura 4. volcanoplot entre las vtratamiento HS y LOG
 
 
-(https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/volcano_hs_vs_plat.jpg)
+![Volcanoplot](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/volcano_hs_vs_plat.jpg)
 
 Figura 5. volcanoplot entre el tratamiento HS y PLAT
 
 
-(https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/volcano_log_vs_plat.jpg)
+![Volcanoplot](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/volcano_log_vs_plat.jpg)
 
 Figura 6. volcanoplot entre las vtratamiento LOG y PLAT
 
