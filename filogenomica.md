@@ -16,7 +16,7 @@ Figura 2. Arbol unpartitioned
 ### Árbol coalescente
 ![Árbol 3](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/graficos_y_arboles/differential_expression/volcanoplots/partitioned.png)
 
-Figura 3. Arbol de coalescente
+Figura 3. Arbol coalescencia
 
 
 ## Análisis arboles
