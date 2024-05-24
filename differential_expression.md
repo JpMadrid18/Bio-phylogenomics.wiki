@@ -1,48 +1,6 @@
 # Análisis de Expresión Diferencial
 
 ## Metodologia
-
-<<<<<<< HEAD
-[Volcano Plot](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/graficos_y_arboles/differential_expression/volcanoplots/volcanoplot_ds_vs_hs_page-0001.jpg)
-Figura 1. volcanoplot comparativo entre las tratamientos HS y DS
-
-
-
-
-[Volcano Plot](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/graficos_y_arboles/differential_expression/volcanoplots/volcano_ds_vs_Log.jpg)
-Figura 2. volcanoplot comparativo entre las tratamientos DS y LOG
-
-
-
-
-
-[Volcano Plot](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/graficos_y_arboles/differential_expression/volcanoplots/volcano_ds_vs_plat.jpg)
-Figura 3. volcanoplot comparativo entre las tratamientos DS y PLAT
-
-
-
-
-[Volcano Plot](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/graficos_y_arboles/differential_expression/volcanoplots/volcano_hs_vs_log.jpg)
-Figura 4. volcanoplot comparativo entre los tratamientos HS y LOG
-
-
-
-
-
-[Volcano Plot](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/graficos_y_arboles/differential_expression/volcanoplots/volcano_hs_vs_plat.jpg)
-Figura 5. volcanoplot comparativo entre el tratamientos HS y PLAT
-
-
-
-
-
-[Volcano Plot](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/graficos_y_arboles/differential_expression/volcanoplots/volcano_log_vs_plat.jpg)
-Figura 6. volcanoplot comparativo entre las vtratamientos LOG y PLAT
-
-
-
-
-=======
 Trinity es un software que tambien tiene integrado un sistema de mapeo basado en bowtie el cual nos permite mapear las lecturas de nuestro ensamblaje. Con el mapeo realizado Trinity tambien nos permite calcular los niveles de expresion de los transcritos para cada una de las muestras. El resultado del mapeo y el calculo de la expresion genica es una matriz que se utilizara para generar los gráficos que se verán a continuacion para realizar los respectivos análisis. Se eligieron las figuras NMDS, Heatmap y Volcanoplot dada las inferencias que estos graficos nos permiten realizar sobre la expresion de los genes respecto a los tratamientos.
 
 
@@ -78,6 +36,7 @@ En la figura 4 observamos que no hay una existencia significativa de genes subre
 
 ### Tabla de Resultados
 
+<<<<<<< HEAD
 | Tratamiento | Subexpresado   | Sobreexpresado  | No significantes |
 |-------------|----------------|-----------------|------------------|
 |  HS y DS    |        70      |        82       |        169       |
@@ -91,6 +50,8 @@ Tabla 1. Tabulacion de los genes subexpresados, sobreexpresados y no significant
 
 Esta tabla es una representacion numerica de los genes subrepresentados y sobrerepresentados para cada uno de los tratamientos, asi mismo, se observan la cantidad de genes no expresion genica no significante. En este caso, el tratamiento con mayor cantidad de genes subrepresentados y sobrerepresentados es LOG y PLAT, asi mismo, es el tratamiento con menor cantidad de genes no significantes.
 
+=======
+>>>>>>> f8fc3c371b0c97d258e98251dedcb53c5323d830
 
 ### Heatmap
 ![Heatmap](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/graficos_y_arboles/differential_expression/volcanoplots/heatmap-1.pdf)
