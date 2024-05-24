@@ -24,7 +24,7 @@ La realizacion de 2 arboles fue con el fin de analizar si existia alguna diferen
 
 Figura 3. Arbol coalescencia
 
-
+Con el análisis de coalescencia se logran observar diferencias en las agrupaciones de los clados, lo que primeramente nos indica que dependiendo del tipo de análisis que realizemos, la filogenia resultante será diferente, por lo que es importante aclarar el tipo de resultados que necesitamos para elegir un tipo de análisis que más se ajuste a lo que buscamos. Dentro de este árbol observamos clados con una ramas muy amplias como es el de Macropus eugenii y Monodelphis domestica, ramas muy amplias nos indican que tan largo fue el periodo de divergencia de ese gen respecto a ambas especies, en contraste, también se observan clados como al que pertenecen Canis lupus y Homo sapiens, los cuales presentan ramas cortas, indicando un periodo de divergencia muy corto (respaldado por un bootstrap de 91). El valor del bootstrap dentro de este arbol nos permite identificar que configuracion de clados es confiable y cual no, ejemplos como el clado de donde divergen Latimeria chalumnae  y Callorhinchus milii presenta un bootstrap de 0.58, este valor no es lo suficientemente alto como para considerar esta configuracion de fiabilidad, por otro lado, el clado de los Anolis cariolinensis y Pelodiscus sinensis presentan bootstrap de 1 y 83 respectivamente, haciendo que esta organizacion sea altamente probable y fiable.
 
 
 
