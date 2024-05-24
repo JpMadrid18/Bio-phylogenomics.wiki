@@ -35,7 +35,7 @@ Figura 6. volcanoplot entre las vtratamiento LOG y PLAT
 En la figura 4 observamos que no hay una existencia significativa de genes subrepresentados para la comparación de variables HS y LOG, esto quiere decir que para este tratamiento en específico aumenta la expresión de uno o más genes para alguna de las dos variables , visualizado en la cantidad de genes alojados en el lado derecho de la gráfica. 
 
 ### Tabla de Resultados
-![Tabla](../results/expresion_diferencial/tabla.png)
+
 
 ### Heatmap
 ![Heatmap](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/graficos_y_arboles/differential_expression/volcanoplots/heatmap-1.pdf)
