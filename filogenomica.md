@@ -13,11 +13,17 @@ Figura 1. Arbol partitioned
 
 Figura 2. Arbol unpartitioned
 
+
+
+## Análisis arboles (Maxima verosimilitud)
+La realizacion de 2 arboles fue con el fin de analizar si existia alguna diferencia en los arboles obtenidos al utilizar bases de datos con las posiciones especificas de los genes o utilizar las secuencias completas sin especificar las posiciones. Como resultado se obtuvieron 2 arboles con una alta similaridad, esto se observa no solo en la organización de los clados para ambos análisis, los bootstrap obtenidos tambien presentan valores iguales o similares, sustentando el hecho de que la señalizacion de las posiciones de las regiones ortólogas. 
 ### Árbol coalescente
+
+
 ![Árbol 3](https://github.com/JpMadrid18/Bio-phylogenomics/blob/main/graficos_y_arboles/differential_expression/volcanoplots/Coalescensia.png)
 
 Figura 3. Arbol coalescencia
 
 
-## Análisis arboles
-La realizacion de 2 arboles fue con el fin de analizar si existia alguna diferencia en los arboles obtenidos al utilizar bases de datos con las posiciones especificas de los genes o utilizar las secuencias completas sin especificar las posiciones. Como resultado se obtuvieron 2 arboles con una alta similaridad, esto se observa no solo en la organización de los clados para ambos análisis, los bootstrap obtenidos tambien presentan valores iguales o similares, sustentando el hecho de que la señalizacion de las posiciones de las regiones ortólogas. 
+
+## Análisis arbol coalescente
