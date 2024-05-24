@@ -20,4 +20,4 @@ Figura 3. Arbol coalescencia
 
 
 ## Análisis arboles
-La realizacion de 2 arboles fue con el fin de analizar si existia alguna diferencia en los arboles obtenidos al utilizar bases de datos con las posiciones especificas de los genes o utilizar las secuencias completas sin especificar las posiciones. Como resultado se obtuvieron 2 arboles con una alta similaridad, esto nos indica que el agregar las posiciones especificas de los genes no influyó de manera importante en la filogenia obtenida, al menos para este análisis. 
+La realizacion de 2 arboles fue con el fin de analizar si existia alguna diferencia en los arboles obtenidos al utilizar bases de datos con las posiciones especificas de los genes o utilizar las secuencias completas sin especificar las posiciones. Como resultado se obtuvieron 2 arboles con una alta similaridad, esto se observa no solo en la organización de los clados para ambos análisis, los bootstrap obtenidos tambien presentan valores iguales o similares, sustentando el hecho de que la señalizacion de las posiciones de las regiones ortólogas. 
